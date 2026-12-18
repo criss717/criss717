@@ -8,7 +8,7 @@
 ---
 
 ### 🚀 Sobre mí
-- 💥 **Mi portfolio:**[portfolio3d](https://portfolio3d-two.vercel.app/)
+- 💥 **Mi portfolio:** [portfolio3d](https://portfolio3d-two.vercel.app/)
 - 🔭 **Proyecto actual:** Trabajando en [Agrobita](https://www.agrobita.es), una plataforma SaaS agrícola.
 - 🌱 **Aprendiendo:** Iot y ciberseguridad.
 - 👨‍💻 **Repositorios:** [Explora mis proyectos](https://github.com/criss717?tab=repositories).
